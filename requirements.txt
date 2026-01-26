@@ -3,5 +3,6 @@ uvicorn
 pandas
 numpy
 scikit-learn
-catboost
 joblib
+catboost
+
