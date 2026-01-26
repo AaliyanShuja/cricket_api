@@ -11,7 +11,19 @@ This guide provides everything needed to build a frontend for the **Cricket Scor
 
 ---
 
-## 2. API JSON Input Schemas
+## 2. Running the Backend
+To start the API server locally, the developer should run:
+
+```bash
+uvicorn main:app --reload
+```
+
+- **Port**: Usually runs on `http://localhost:8000`.
+- **Note**: Ensure dependencies are installed first via `pip install -r requirements.txt`.
+
+---
+
+## 3. API JSON Input Schemas
 
 The API has two main endpoints. Here are the exact JSON structures they expect.
 
